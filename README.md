@@ -1,2 +1,1 @@
-# nexus-Dex-
-Uma pokedex
+Uma Pokédex futurista para download – Nexus-Dex
