@@ -1,0 +1,2 @@
+# nexus-Dex-
+Uma pokedex
